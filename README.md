@@ -374,3 +374,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [uAgent](https://github.com/fetchai/uagents) - Agent protocol
 
 ---
+
+> Built by [@gautammanak1](https://github.com/gautammanak1)
